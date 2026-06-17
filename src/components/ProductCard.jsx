@@ -1,13 +1,9 @@
-import {
-useContext
-}
-from "react";
+import {useContext} from "react";
+
+import {CartContext} from "../context/CartContext";
 
 
-import {
-CartContext
-}
-from "../context/CartContext";
+import {FaHeart} from "react-icons/fa";
 
 
 function ProductCard({product}){
@@ -17,17 +13,20 @@ const {addCart}=useContext(CartContext);
 
 
 
-return (
+
+
+return(
 
 <div className="card">
+
+
+
 
 
 <img src={product.image}/>
 
 
-<h3>
-{product.title}
-</h3>
+<h3>{product.title}</h3>
 
 
 <p>
@@ -38,6 +37,7 @@ return (
 <h2>
 ${product.price}
 </h2>
+
 
 
 <button
@@ -51,11 +51,10 @@ Add Cart
 </button>
 
 
+
 </div>
 
-
 )
-
 
 }
 

@@ -3,7 +3,7 @@ import {motion} from "framer-motion";
 import ProductCard from "../components/ProductCard";
 
 import products from "../data/products";
-
+import {Link} from "react-router-dom";
 
 import {
 FaTruck,
@@ -69,18 +69,14 @@ home essentials and lifestyle products.
 <div className="hero-buttons">
 
 
-<button>
-
-Shop Now
-
-</button>
+<Link to="/products">
+  <button>Shop Now</button>
+</Link>
 
 
-<button className="outline">
-
-Explore
-
-</button>
+<Link to="/categories">
+  <button className="outline">Explore</button>
+</Link>
 
 
 </div>
@@ -306,11 +302,10 @@ Get amazing discounts on your favourite products.
 
 
 
-<button>
 
-Start Shopping
-
-</button>
+<Link to="/products">
+  <button>Start Shopping</button>
+</Link>
 
 
 </motion.div>
@@ -436,11 +431,13 @@ Join thousands of customers today.
 </p>
 
 
+<Link to="/signup">
+
 <button>
-
 Create Account
-
 </button>
+
+</Link>
 
 
 

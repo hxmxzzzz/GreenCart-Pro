@@ -1,7 +1,9 @@
 import {useState,useContext} from "react";
 
 import {Link, NavLink} from "react-router-dom";
-
+import {FaUserCircle} from "react-icons/fa";
+import {FaSearch} from "react-icons/fa";
+import {AuthContext} from "../context/AuthContext";
 import {
 FaShoppingCart,
 FaLeaf,
@@ -22,7 +24,7 @@ const {cart}=useContext(CartContext);
 
 const [open,setOpen]=useState(false);
 
-
+const {user}=useContext(AuthContext);
 
 return (
 
@@ -189,11 +191,29 @@ Contact
 
 
 
-<button className="login-btn">
+{
+
+user ?
+
+
+<Link className="profile-btn" to="/profile">
+
+<FaUserCircle/>
+
+{user.name}
+
+</Link>
+
+
+:
+
+<Link className="login-btn" to="/login">
 
 Login
 
-</button>
+</Link>
+
+}
 
 
 

@@ -511,7 +511,6 @@ display:flex;
 
 
 }
-
 /* =========================
  HERO
 ========================= */
@@ -1706,6 +1705,210 @@ box-shadow:
 
 }
 
+/* AUTH */
+
+
+.auth-page{
+
+min-height:80vh;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+}
+
+
+.auth-box{
+
+width:420px;
+
+padding:45px;
+
+background:white;
+
+border-radius:35px;
+
+box-shadow:
+0 20px 60px #0002;
+
+}
+
+
+
+.auth-box input{
+
+margin:15px 0;
+
+}
+
+
+
+.auth-box button{
+
+width:100%;
+
+background:#16A34A;
+
+color:white;
+
+padding:16px;
+
+border-radius:30px;
+
+}
+
+
+
+.auth-box button:hover{
+
+background:#052E16;
+
+transform:translateY(-5px);
+
+}
+
+
+
+
+/* PROFILE */
+
+
+.profile{
+
+padding:60px 8%;
+
+}
+
+
+
+.profile-card{
+
+background:white;
+
+padding:50px;
+
+border-radius:40px;
+
+text-align:center;
+
+box-shadow:
+0 20px 60px #0002;
+
+}
+
+
+
+.profile-card svg{
+
+font-size:70px;
+
+color:#16A34A;
+
+}
+
+
+
+.dashboard{
+
+margin-top:40px;
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:30px;
+
+}
+
+
+
+.dashboard div{
+
+background:white;
+
+padding:40px;
+
+border-radius:30px;
+
+text-align:center;
+
+transition:.3s;
+
+box-shadow:
+0 15px 40px #0002;
+
+}
+
+
+
+.dashboard div:hover{
+
+transform:translateY(-10px);
+
+box-shadow:
+0 20px 50px #16A34A55;
+
+}
+
+
+
+.dashboard svg{
+
+font-size:45px;
+
+color:#16A34A;
+
+}
+
+
+
+.profile-btn{
+
+display:flex;
+
+gap:10px;
+
+align-items:center;
+
+background:#052E16;
+
+color:white;
+
+padding:12px 25px;
+
+border-radius:30px;
+
+}
+
+
+
+.profile-btn:hover{
+
+transform:scale(1.05);
+
+}
+
+
+
+@media(max-width:700px){
+
+.dashboard{
+
+grid-template-columns:1fr;
+
+}
+
+.auth-box{
+
+width:90%;
+
+}
+
+}
+
 /* ==========================
  CART PREMIUM UI
 ========================== */
@@ -2769,3 +2972,4 @@ font-size:30px;
 
 
 }
+
